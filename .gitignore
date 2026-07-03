@@ -1,0 +1,10 @@
+node_modules
+.pnpm-store/
+mcp/dist
+.DS_Store
+
+# Secrets / local agent config
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
